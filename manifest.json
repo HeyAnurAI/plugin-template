@@ -1,0 +1,9 @@
+{
+  "id": "example",
+  "name": "Example",
+  "what": "Says hello in the status bar. Replace this with what your plugin does, in one sentence.",
+  "version": "0.1.0",
+  "apiVersion": 6,
+  "kind": "standard",
+  "actions": [{ "id": "hello", "label": "Say hello" }]
+}
